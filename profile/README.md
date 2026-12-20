@@ -1,5 +1,7 @@
 # Asmory
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **Packages for the instruction level.**
 
 Asmory is building an Assembly package ecosystem where ISA versions,
@@ -30,3 +32,7 @@ RISC-V, SIMD, ABIs, ELF/COFF/Mach-O, assemblers, linkers and high-performance
 computing.
 
 → **[Asmory/Asmory](https://github.com/Asmory/Asmory)**
+
+### License
+
+[MITNC-1.0](../LICENSE) ([MIT + NO CLAUDE License](https://github.com/the-shop/mitnc)).
